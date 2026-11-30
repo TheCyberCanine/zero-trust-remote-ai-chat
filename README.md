@@ -5,7 +5,7 @@
 ![Zero Trust](https://img.shields.io/badge/Architecture-Zero%20Trust-blue)
 ![ZTNA](https://img.shields.io/badge/Security-ZTNA-darkblue)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-Tunnel%20%2B%20Access-orange)
-![Ollama](https://img.shields.io/badge/AI-Ollama%20%2B%20qwen3%3A14b-green)
+![Ollama](https://img.shields.io/badge/AI-Ollama%20%2B%20qwen3%3A8b-green)
 ![Platform](https://img.shields.io/badge/Platform-Windows-lightgrey)
 ![Cost](https://img.shields.io/badge/Cost-%240-brightgreen)
 
@@ -42,7 +42,7 @@ Turns out deploying it once taught me more than I expected.
 [Local Hardware — Homelab]
      │
      ├── Open WebUI        (self-hosted chat interface, Docker)
-     └── Ollama + qwen3:14b (local AI inference)
+     └── Ollama + qwen3:8b (local AI inference)
 ```
 
 ---
@@ -51,7 +51,7 @@ Turns out deploying it once taught me more than I expected.
 
 | Component | Role |
 |---|---|
-| [Ollama](https://ollama.com) + qwen3:14b | Local AI inference on personal hardware |
+| [Ollama](https://ollama.com) + qwen3:8b | Local AI inference on personal hardware |
 | [Open WebUI](https://github.com/open-webui/open-webui) | Self-hosted chat interface (Docker container) |
 | [Cloudflare Tunnel](https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/) | Encrypted outbound-only connection, zero inbound exposure |
 | [Cloudflare Access](https://developers.cloudflare.com/cloudflare-one/policies/access/) | Identity-based access control, email OTP verification |
@@ -100,7 +100,7 @@ Security properties
 ## 🚀 How to replicate this
 
 ### Prerequisites
-- Windows PC (16GB+ RAM recommended for qwen3:14b)
+- Windows PC (8GB+ RAM recommended for qwen3:8b)
 - Docker Desktop for Windows
 - A domain name (free with Cloudflare DNS)
 - A free Cloudflare account
@@ -108,7 +108,7 @@ Security properties
 ### 1. Install Ollama + pull model
 ```powershell
 # Download installer from https://ollama.com
-ollama pull qwen3:14b
+ollama pull qwen3:8b
 ollama serve
 ```
 

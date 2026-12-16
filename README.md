@@ -29,17 +29,17 @@ Turns out deploying it once taught me more than I expected.
 [User / PWA]
      │  HTTPS request via any device
      ▼
-[Cloudflare Edge — Global Network]
-     │  Bot Fight Mode    — blocks automated scanners
-     │  Page Shield       — monitors client-side scripts
-     │  Cloudflare Access — identity-based gate (email OTP)
+[Cloudflare Edge: Global Network]
+     │  Bot Fight Mode    : blocks automated scanners
+     │  Page Shield       : monitors client-side scripts
+     │  Cloudflare Access: identity-based gate (email OTP)
      │                      unauthenticated traffic blocked here
      ▼
 [Secure Transport]
-     │  Cloudflare Tunnel — encrypted, outbound-only
+     │  Cloudflare Tunnel: encrypted, outbound-only
      │  No open ports. No inbound rules. No static IP.
      ▼
-[Local Hardware — Homelab]
+[Local Hardware: Homelab]
      │
      ├── Open WebUI        (self-hosted chat interface, Docker)
      └── Ollama + qwen3:8b (local AI inference)
@@ -149,13 +149,13 @@ cloudflared service install
 ### 7. Install as PWA on iPhone
 1. Open your domain in Safari
 2. Share → Add to Home Screen
-3. Done — works like a native app, no App Store needed
+3. Done. Works like a native app, no App Store needed
 
 ---
 
 ## 💡 What I learned
 
-Reading about Zero Trust is one thing. Actually implementing the identity layer, understanding why outbound-only tunnels eliminate inbound attack surface, and debugging authentication flows yourself — that's where the real understanding comes from.
+Reading about Zero Trust is one thing. Actually implementing the identity layer, understanding why outbound-only tunnels eliminate inbound attack surface, and debugging authentication flows yourself. That's where the real understanding comes from.
 
 Hands-on concepts covered:
 - Zero Trust Network Access (ZTNA)

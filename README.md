@@ -13,7 +13,7 @@
 
 ## 📌 Overview
 
-I built my own AI study assistant and secured it with a Zero Trust access model. Accessible from any device, anywhere in the world no open ports, no static IP exposed, no inbound firewall rules.
+This documents a build of a personal AI study assistant secured with a Zero Trust access model: accessible from any device, with no open ports, no static IP exposed, and no inbound firewall rules. It describes the documented architecture, not necessarily a currently live setup; access methods can change over time.
 
 The same Zero Trust architecture enterprises pay six figures to implement, running on personal hardware for $0.
 
@@ -112,12 +112,11 @@ ollama pull qwen3:8b
 ollama serve
 ```
 
-### 2. Install Open WebUI via pip
+### 2. Install Open WebUI (Docker, as in the diagram)
 ```powershell
-pip install open-webui
-open-webui serve
+docker run -d -p 8080:8080 --add-host=host.docker.internal:host-gateway -v open-webui:/app/backend/data --name open-webui ghcr.io/open-webui/open-webui:main
 ```
-Open WebUI will be available at `http://localhost:8080`
+Open WebUI will be available at `http://localhost:8080`. A pip install (`pip install open-webui`, then `open-webui serve`) also works; Docker matches the architecture above and keeps the app isolated.
 
 ### 3. Set up Cloudflare Tunnel
 ```powershell
@@ -176,4 +175,4 @@ Hands-on concepts covered:
 
 ---
 
-*Built on Windows. Secured with Cloudflare. Runs 24/7 for $0.*
+*Built on Windows. Secured with Cloudflare. Designed to run around the clock for $0.*

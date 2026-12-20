@@ -11,6 +11,8 @@
 
 ---
 
+**Start here:** [Architecture diagram](Diagram.png) · [How to replicate this](#-how-to-replicate-this)
+
 ## 📌 Overview
 
 This documents a build of a personal AI study assistant secured with a Zero Trust access model: accessible from any device, with no open ports, no static IP exposed, and no inbound firewall rules. It describes the documented architecture, not necessarily a currently live setup; access methods can change over time.

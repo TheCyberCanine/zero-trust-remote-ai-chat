@@ -1,7 +1,8 @@
-remote_theme: "mmistakes/minimal-mistakes@4.28.0"
-minimal_mistakes_skin: dark
+remote_theme: just-the-docs/just-the-docs
+color_scheme: dark
+title: Zero Trust Secured Local AI Study Assistant
 description: A private, self-hosted AI study assistant secured with a Zero Trust access model built on personal hardware for $0.
-plugins:
-  - jekyll-include-cache
-author:
-  name: Connor Gibson
+
+
+
+
